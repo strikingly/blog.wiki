@@ -1,1 +1,1 @@
-[Channels to share your blog posts](/strikingly/blog/wiki/sharing)
+[Channels to share your blog posts](/strikingly/blog/wiki/Channels-to-Share-Your-Blog-Post)
